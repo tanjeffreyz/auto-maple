@@ -2,7 +2,7 @@
   Auto Maple
 </h1>
 
-Auto Maple is an intelligent Python AI that plays MapleStory, a 2D side-scrolling MMORPG, using simulated key presses, TensorFlow machine learning, OpenCV template matching, and other computer vision techniques.
+Auto Maple is an AI bot that plays MapleStory, a 2D side-scrolling MMORPG, using simulated key presses, TensorFlow machine learning, OpenCV template matching, and other computer vision techniques.
 
 Community-created resources, such as **command books** for each class and **routines** for each map, can be found in the **[resources repository](https://github.com/tanjeffreyz/auto-maple-resources)**.
 
@@ -149,14 +149,15 @@ Auto Maple has the ability to automatically solve "runes", or in-game arrow key 
   Video Demonstration
 </h2>
 
-<p align="center">
-  <a href="https://youtu.be/iNj1CWW2--8?si=MA4n6EAHokI9FX8B"><b>Click below to watch the full video</b></a>
-</p>
 
 <p align="center">
   <a href="https://youtu.be/iNj1CWW2--8?si=MA4n6EAHokI9FX8B">
     <img src="https://user-images.githubusercontent.com/69165598/123308656-c5b61100-d4d8-11eb-99ac-c465665474b5.gif" width="600px"/>
   </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/iNj1CWW2--8?si=MA4n6EAHokI9FX8B"><b>Click here to watch the full video</b></a>
 </p>
 
 <br>
