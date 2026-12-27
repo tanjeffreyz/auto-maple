@@ -182,9 +182,6 @@ Auto Maple has the ability to automatically solve "runes", or in-game arrow key 
     Download and unzip the latest <a href="https://github.com/tanjeffreyz02/auto-maple/releases">Auto Maple release</a>.
   </li>
   <li>
-    Download the <a href="https://drive.google.com/drive/folders/1SPdTNF4KZczoWyWTgfyTBRvLvy7WSGpu?usp=sharing">TensorFlow model</a> and unzip the "models" folder into Auto Maple's "assets" directory.
-  </li>
-  <li>
     Inside Auto Maple's main directory, open a command prompt and run:
     <pre><code>python -m pip install -r requirements.txt</code></pre>
   </li>
